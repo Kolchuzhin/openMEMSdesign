@@ -1,6 +1,10 @@
 # openMEMSdesign: 
 various open source and reverse engineering MEMS layouts
 
+## Reference
+
+[MEMS - nice die pictures](https://www.eevblog.com/forum/projects/mems-nice-die-pictures/)
+
 ## pressure sensor
 
 | [simple CMOS pressure sensor](http://opencircuitdesign.com/~tim/research/sensor/sensor.html) | [pressure_sensor](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/pressure_sensor.svg) | 
