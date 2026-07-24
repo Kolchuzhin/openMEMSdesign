@@ -68,6 +68,7 @@ various open source and reverse engineering MEMS layouts
 ## microfluidics / BioMEMS
 * [microfluidic_mixer](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/microfluidic_mixer.svg)
 * fluidic logic
+  
 ===========================================================================
 
 # commercial MEMS processes:
