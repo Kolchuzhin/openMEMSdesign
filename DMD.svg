@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="172.37175mm"
+   height="172.37175mm"
+   viewBox="0 0 172.37175 172.37175"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   sodipodi:docname="DMD.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title16919">DMD</title>
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="1.2938725"
+     inkscape:cx="281.71246"
+     inkscape:cy="384.89109"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="3752"
+     inkscape:window-y="92"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(24.87721,-130.1296)">
+    <path
+       style="fill:#ff8080;stroke:#ff2727;stroke-width:0.23325px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m -24.760585,237.54122 6.29775,6.531 v 25.89076 l -6.29775,6.29775 v 26.124 h 26.124 l 6.29775,-6.531 h 25.890749 l 6.531002,6.531 H 78.569167 V 288.62298 H 48.479915 L 28.187164,268.33024 v -9.09675 l 76.039506,-76.03951 h 9.09675 l 20.29275,20.29274 v 30.08926 h 13.76175 v -38.48625 l -6.29775,-6.53101 v -25.89074 l 6.29775,-6.29775 v -26.124 h -26.124 l -6.29775,6.531 H 89.065417 l -6.29775,-6.531 H 44.048165 v 13.76175 h 30.089252 l 20.29275,20.29275 v 9.09675 l -76.039502,76.0395 H 9.293914 l -20.292749,-20.29276 v -30.08924 h -13.76175 z"
+       id="layout_M3"
+       inkscape:label="layout_M3" />
+    <path
+       id="layout_M4_yoke"
+       style="fill:#55d400;fill-opacity:0.387755;stroke:#0dff0d;stroke-width:0.23325px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 60.375467,130.24639 27.75696,27.75645 6.06423,-6.06423 10.963163,10.72957 -30.450509,30.47909 -10.834834,-10.88649 18.19321,-18.1932 -29.38942,-29.38942 -6.064234,0.23306 v 27.75696 L 7.661372,201.62084 H -20.32865 v 6.06423 L 9.06077,237.0745 27.253975,218.64823 38.21713,229.61086 7.661372,260.16662 -3.301783,249.20347 2.996024,243.13924 -24.760421,215.38228 v 87.00244 h 87.001928 l -27.756449,-27.75697 -6.064746,6.29781 -10.962638,-10.96264 30.555757,-30.55575 10.962636,10.96263 -18.193202,18.19373 29.155842,29.38942 h 6.06475 v -27.99003 l 38.952663,-38.95266 h 27.99002 v -6.06474 l -29.38942,-29.15585 -18.193723,18.19321 -10.96264,-10.96264 30.555763,-30.55575 10.96264,10.96263 -6.11845,6.19127 27.5776,27.62992 v -87.00192 z m 67.875963,6.99802 12.12898,12.12898 -12.12898,12.12897 -12.12897,-12.12897 z M -5.634457,271.12926 6.494519,283.25824 -5.634457,295.38721 -17.763432,283.25824 Z"
+       inkscape:label="layout_M4_yoke" />
+    <path
+       id="layout_M3_yoke_adress_electrode1"
+       style="fill:#ffcc00;stroke:#ffff0d;stroke-width:0.23325px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 13.958662,137.2439 -31.721578,31.72157 v 20.5264 h 13.295313 l 4.897892,4.89789 v 4.89841 29.15636 l 8.630481,8.62997 73.006917,-73.00692 -8.62997,-8.63048 -29.156358,0.23358 H 39.38295 l -4.897892,-5.13147 V 137.2439 Z m 5.597592,37.31917 h 13.76195 v 13.76194 h -13.76195 z"
+       inkscape:label="layout_M3_yoke_adress_electrode1" />
+    <path
+       id="layout_M3_yoke_adress_electrode2"
+       style="fill:#0000ff;stroke:#2727ff;stroke-width:0.23325px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 113.55672,195.78967 -72.773855,72.77386 8.396903,8.62996 h 29.156359 4.89789 l 4.89841,4.89841 v 13.29532 h 20.759463 l 31.48852,-31.7221 v -20.52587 h -13.29532 l -4.89841,-4.89842 v -4.89789 -29.15636 z m -24.258473,48.5154 H 103.0602 v 13.76195 H 89.298247 Z"
+       inkscape:label="layout_M3_yoke_adress_electrode2" />
+    <path
+       id="layout_M4_adress_electrode1"
+       style="fill:#ffff00;stroke:#ffff0d;stroke-width:0.23325px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 13.958662,137.2439 -31.721578,31.72157 v 20.5264 H 2.996024 L 34.485058,158.00284 V 137.2439 Z M 8.360554,151.23839 20.48953,163.36737 8.360554,175.49634 -3.768421,163.36737 Z"
+       inkscape:label="layout_M4_adress_electrode1" />
+    <path
+       id="layout_M4_adress_electrode2"
+       style="fill:#00ffff;stroke:#2727ff;stroke-width:0.23325px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 119.85453,243.13925 -31.722103,31.72208 v 20.52589 h 20.759463 l 31.48852,-31.48852 v -20.75945 z m -5.36505,13.995 12.12898,12.12898 -12.12898,12.12898 -12.36204,-12.12898 z"
+       inkscape:label="layout_M4_adress_electrode2" />
+    <path
+       style="fill:#ff8080;stroke:#ff2727;stroke-width:0.23325px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 147.37792,277.19373 -25.191,25.191 h 25.191 z"
+       id="layout_M4_2"
+       inkscape:label="layout_M4_2" />
+    <path
+       style="fill:#ff8080;stroke:#ff2727;stroke-width:0.23325px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 0.430415,130.24623 -25.191,25.191 v -25.191 z"
+       id="layout_M4_1"
+       inkscape:label="layout_M4_1" />
+    <path
+       style="fill:#668000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.264583"
+       d="m -20.328835,283.25824 14.694751,14.4615 14.694749,-14.4615 -14.694749,-14.69475 z m 2.56575,0 12.129001,-12.12901 12.129,12.12901 -12.129,12.12899 z"
+       id="VIA34_4"
+       inkscape:label="VIA34_4" />
+    <path
+       style="fill:#668000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.264583"
+       d="m 113.78992,149.37273 14.4615,14.69475 14.69475,-14.69475 -14.69475,-14.69475 z m 2.3325,0 12.129,-12.129 12.129,12.129 -12.129,12.129 z"
+       id="VIA34_3"
+       inkscape:label="VIA34_3" />
+    <path
+       style="fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.264583"
+       d="m 46.613914,216.31547 14.694753,14.69475 14.69475,-14.69475 -14.69475,-14.69475 z m 2.56575,0 12.129003,-12.129 12.129,12.129 -12.129,12.129 z"
+       id="VIA45"
+       inkscape:label="VIA45" />
+    <path
+       style="fill:#000080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.264583"
+       d="m 99.794917,269.26323 14.694753,14.69475 14.4615,-14.69475 -14.4615,-14.69475 z m 2.332503,0 12.36225,-12.129 12.129,12.129 -12.129,12.129 z"
+       id="VIA34_2"
+       inkscape:label="VIA34_2" />
+    <path
+       style="fill:#aa8800;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.264583"
+       d="M -6.100584,163.36773 8.360914,178.06247 23.055666,163.36773 8.360914,148.67298 Z m 2.332498,0 12.129,-12.129 12.129,12.129 -12.129,12.129 z"
+       id="VIA34_1"
+       inkscape:label="VIA34_1" />
+    <path
+       id="layout_M5_mirror"
+       style="fill:#b3b3b3;fill-opacity:0.5;stroke:#5f5f5f;stroke-width:0.23325px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="M -24.760421,130.24639 V 302.38472 H 147.37791 V 130.24639 Z m 86.068648,73.93967 12.12898,12.12898 -12.12898,12.12898 -12.128975,-12.12898 z"
+       inkscape:label="layout_M5_mirror" />
+  </g>
+  <metadata
+     id="metadata16917">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>DMD</dc:title>
+        <dc:date>2026-08-05</dc:date>
+        <dc:description>digital micromirror device</dc:description>
+        <dc:publisher>
+          <cc:Agent>
+            <dc:title>vladimir.kolchuzhin@ieee.org</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-nc/4.0/" />
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-nc/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:prohibits
+           rdf:resource="http://creativecommons.org/ns#CommercialUse" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
