@@ -35,11 +35,9 @@ various open source and reverse engineering MEMS layouts
 
 ## micromirrors
 
-[TI DMD micromirror](https://doi.org/10.1109/JEDS.2014.2309129)
-
-| [LMGT 2D micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/LMGT_micromirror.svg) | [micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/micromirror.svg) | [cascaded micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/cascaded_micromirror.svg) | 
-|:------------------:|:------------------:|:------------------:|
-| ![LMGT_micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/LMGT_micromirror.svg) | ![micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/micromirror.svg) | ![cascaded_micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/cascaded_micromirror.svg) |
+| [LMGT 2D micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/LMGT_micromirror.svg) | [micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/micromirror.svg) | [cascaded micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/cascaded_micromirror.svg) | [TI DMD micromirror](https://doi.org/10.1109/JEDS.2014.2309129) |
+|:------------------:|:------------------:|:------------------:|:------------------:|
+| ![LMGT_micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/LMGT_micromirror.svg) | ![micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/micromirror.svg) | ![cascaded_micromirror](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/cascaded_micromirror.svg) | ![DMD](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/DMD.svg)|
 
 ## compliant mechanisms
 * [Sperrklinke](https://github.com/Kolchuzhin/openMEMSdesign/blob/master/Sperrklinke.svg)
